@@ -1,9 +1,4 @@
-# Welcome to the Material Analytics Notebook!
+# Thanks for checking out MatPy
 
-This is a toolbox that can be used to plot and analyze mechanical properties of materials.
-
-This comes with Notebooks that show the development process and visuals related to the project. Additionally, there are a few modules, (usable, but still under work) that can be used to plot data (graph_suite.py) and analyze data (test_suite.py).
-
-To my understanding, there are **no** tools currently available to automatically determine the yield stress of a material. This is a huge drawback for large datasets, and so the **yield_stress()** function seeks to create a universal tool to do so, using ML clustering, as well as basic regression analysis.
-
-Please feel free to contribute or fork this software!
+MatPy is a Python package that predicts the yield stress of a material given a discrete experimental dataset.
+Using this predicted yield point, it can then reconstitute an expected physical model for the material. The larger the given data, the more accurate of a model MatPy can produce.
