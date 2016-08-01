@@ -7,4 +7,4 @@ Once you have parsed your file, you can do the following:
 
 this function supports inline latex through matplotlib,so you can also do this:
 
-    graph_suite.plot2D(data, title = 'Stress ($\sigma$) vs Strain ($\epsilon$')
+    graph_suite.plot2D(data, title = 'Stress ($\sigma$) vs Strain ($\epsilon$)' )
